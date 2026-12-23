@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="Custom HXMT Processing Orchestrator cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="HXMT Processing Orchestrator · Coordinate research-stage Insight-HXMT event processing and products.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # Custom HXMT Processing Orchestrator
+
+[Custom HXMT Processing Orchestrator cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/custom-hxmt-processing-orchestrator/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/custom-hxmt-processing-orchestrator/actions/workflows/quality-checks.yml)
 
